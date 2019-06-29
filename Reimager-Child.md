@@ -1,0 +1,2 @@
+Handles Reimager image processing and fs operations. It will only hold enough state to watch directories and other
+long-term fs or canvas related processes but sends all final data to the main process.
